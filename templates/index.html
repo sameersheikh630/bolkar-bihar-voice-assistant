@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c8c">
+  <title>BolKar — Bihar Government Services</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">ब</span><div><strong>BolKar</strong><small>सरकारी सेवाएँ, बातचीत से</small></div></div>
+      <span class="pill">Bihar • Demo</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">VOICE-FIRST ASSISTANT</p>
+      <h1>नमस्ते! बताइए, किस सरकारी सेवा में मदद चाहिए?</h1>
+      <p class="sub">हिंदी या Hinglish में बोलें। मैं आपको आसान भाषा में अगला कदम बताऊँगा।</p>
+      <div class="language-row">
+        <label for="language">बात करने की भाषा</label>
+        <select id="language">
+          <option value="hi-IN">हिंदी</option>
+          <option value="en-IN">English (India)</option>
+        </select>
+      </div>
+      <div class="mic-wrap">
+        <button id="micButton" class="mic-button" aria-label="बोलना शुरू करें"><span class="mic-icon">🎙</span></button>
+        <p id="micStatus" class="mic-status">बोलने के लिए माइक्रोफोन दबाएँ</p>
+        <p class="hint">उदाहरण: “मुझे income certificate बनवाना है”</p>
+      </div>
+      <div class="transcript-box">
+        <label for="transcript">आपकी बात</label>
+        <textarea id="transcript" rows="2" placeholder="आपकी आवाज़ यहाँ लिखाई में दिखेगी…"></textarea>
+        <div class="actions"><button id="sendButton" class="primary">पूछें <span>→</span></button><button id="clearButton" class="quiet">साफ़ करें</button></div>
+      </div>
+    </section>
+
+    <section id="responseCard" class="response-card hidden" aria-live="polite">
+      <div class="response-head"><span class="assistant-avatar">ब</span><div><strong id="responseTitle">BolKar का जवाब</strong><small>आसान भाषा में मार्गदर्शन</small></div><button id="speakButton" class="sound-button" title="जवाब सुनें">🔊</button></div>
+      <p id="responseText"></p>
+      <div id="checklistWrap" class="checklist-wrap hidden"><h3>तैयारी की सूची</h3><ul id="checklist"></ul></div>
+      <a id="portalLink" class="portal-link hidden" target="_blank" rel="noopener noreferrer">आधिकारिक पोर्टल खोलें ↗</a>
+      <p class="disclaimer">ध्यान दें: यह मार्गदर्शन डेमो है। दस्तावेज़, पात्रता, शुल्क और नियम आवेदन से पहले आधिकारिक पोर्टल पर जाँचें। BolKar आवेदन जमा नहीं करता और सरकारी विभाग का प्रतिनिधि नहीं है।</p>
+    </section>
+
+    <footer><span>🔒 OTP, पासवर्ड या आधार नंबर चैट में न लिखें।</span><span>BolKar prototype • Built for Bharat</span></footer>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
